@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Violette — Haute Joaillerie &amp; Quiet Luxury Atelier</title>
+  <meta
+    name="description"
+    content="Violette is a boutique Parisian haute joaillerie atelier crafting modern heirlooms in 18k rose gold, royal amethyst, and rare luminous stones."
+  />
+
+  <!-- Google Fonts: Cormorant Garamond & Jost -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    document.documentElement.classList.add('js-enabled');
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Shared SVG Gradients & Definitions -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="rg-metal" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#9A6642" />
+        <stop offset="28%" stop-color="#C9956B" />
+        <stop offset="52%" stop-color="#EDD0B5" />
+        <stop offset="76%" stop-color="#C9956B" />
+        <stop offset="100%" stop-color="#8B5A38" />
+      </linearGradient>
+
+      <linearGradient id="rg-metal-v" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#EED2B8" />
+        <stop offset="48%" stop-color="#C9956B" />
+        <stop offset="100%" stop-color="#8B5A38" />
+      </linearGradient>
+
+      <linearGradient id="gem-amethyst" x1="15%" y1="5%" x2="85%" y2="95%">
+        <stop offset="0%" stop-color="#EAE1F8" />
+        <stop offset="24%" stop-color="#A688D6" />
+        <stop offset="58%" stop-color="#6B4BA1" />
+        <stop offset="100%" stop-color="#2A1745" />
+      </linearGradient>
+
+      <linearGradient id="gem-lilac" x1="10%" y1="0%" x2="90%" y2="100%">
+        <stop offset="0%" stop-color="#F7F3FB" />
+        <stop offset="35%" stop-color="#D9CCF0" />
+        <stop offset="75%" stop-color="#8F6EC4" />
+        <stop offset="100%" stop-color="#4B2E7A" />
+      </linearGradient>
+
+      <linearGradient id="gem-aubergine" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#9C7CD1" />
+        <stop offset="40%" stop-color="#533584" />
+        <stop offset="100%" stop-color="#2A1745" />
+      </linearGradient>
+
+      <radialGradient id="gem-pearl" cx="35%" cy="32%" r="68%">
+        <stop offset="0%" stop-color="#F7F3FB" />
+        <stop offset="55%" stop-color="#EAE1F7" />
+        <stop offset="85%" stop-color="#D9CCF0" />
+        <stop offset="100%" stop-color="#B9A6DC" />
+      </radialGradient>
+
+      <linearGradient id="gem-diamond" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#F7F3FB" />
+        <stop offset="48%" stop-color="#E5DAF6" />
+        <stop offset="100%" stop-color="#C8B6E8" />
+      </linearGradient>
+
+      <radialGradient id="soft-glow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#F7F3FB" stop-opacity="0.9" />
+        <stop offset="55%" stop-color="#D9CCF0" stop-opacity="0.35" />
+        <stop offset="100%" stop-color="#D9CCF0" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+  </svg>
+
+  <!-- 1. ANNOUNCEMENT BAR -->
+  <div class="announcement-bar" role="region" aria-label="Atelier service highlights">
+    <p class="announcement-bar__text">
+      Complimentary Insured Shipping Worldwide <span class="announcement-bar__sep" aria-hidden="true">·</span>
+      30-Day Atelier Returns <span class="announcement-bar__sep" aria-hidden="true">·</span>
+      Ethically Sourced Gemstones
+    </p>
+  </div>
+
+  <!-- 2. STICKY TRANSPARENT NAVBAR -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <button
+        class="icon-btn nav-mobile-toggle"
+        type="button"
+        id="mobileMenuBtn"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+          <line x1="0" y1="1" x2="20" y2="1" stroke="currentColor" stroke-width="1.2" />
+          <line x1="0" y1="7" x2="15" y2="7" stroke="currentColor" stroke-width="1.2" />
+          <line x1="0" y1="13" x2="20" y2="13" stroke="currentColor" stroke-width="1.2" />
+        </svg>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#categories" class="nav-link">Collections</a>
+        <a href="#bestsellers" class="nav-link">Signature Pieces</a>
+        <a href="#four-cs" class="nav-link">Craft</a>
+        <a href="#bridal" class="nav-link">Bridal</a>
+      </nav>
+
+      <a href="#hero" class="brand-logo" aria-label="Violette home">
+        <svg class="brand-logo__gem" width="16" height="18" viewBox="0 0 16 18" fill="none" aria-hidden="true">
+          <polygon points="8,1 14.5,6.5 8,17 1.5,6.5" fill="url(#gem-lilac)" stroke="#C9956B" stroke-width="1.1" />
+          <polygon points="8,1 11.5,6.5 8,12 4.5,6.5" fill="#F7F3FB" fill-opacity="0.45" />
+          <line x1="1.5" y1="6.5" x2="14.5" y2="6.5" stroke="#C9956B" stroke-width="0.7" />
+        </svg>
+        <span class="brand-logo__word">Violette</span>
+      </a>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          type="button"
+          id="searchToggleBtn"
+          aria-label="Search Violette creations"
+          aria-controls="searchDialog"
+        >
+          <svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="6.2" stroke="currentColor" stroke-width="1.25" />
+            <line x1="13.6" y1="13.6" x2="18" y2="18" stroke="#C9956B" stroke-width="1.35" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <button
+          class="icon-btn icon-btn--badged"
+          type="button"
+          id="likesToggleBtn"
+          aria-label="Open liked creations"
+          aria-controls="likesDialog"
+        >
+          <svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path
+              d="M10 17.2C10 17.2 3 12.6 3 7.6C3 5.2 4.9 3.4 7.1 3.4C8.4 3.4 9.5 4.1 10 5.1C10.5 4.1 11.6 3.4 12.9 3.4C15.1 3.4 17 5.2 17 7.6C17 12.6 10 17.2 10 17.2Z"
+              stroke="currentColor"
+              stroke-width="1.25"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="nav-badge" id="likesCountBadge" hidden>0</span>
+        </button>
+
+        <button
+          class="icon-btn icon-btn--badged"
+          type="button"
+          id="bagToggleBtn"
+          aria-label="Open shopping bag"
+          aria-controls="bagDialog"
+        >
+          <svg width="19" height="20" viewBox="0 0 20 21" fill="none" aria-hidden="true">
+            <path d="M3.5 7.2H16.5L17.4 18.5C17.45 19.1 17 19.6 16.4 19.6H3.6C3 19.6 2.55 19.1 2.6 18.5L3.5 7.2Z" stroke="currentColor" stroke-width="1.25" />
+            <path d="M6.8 7.2V5.3C6.8 3.53 8.23 2.1 10 2.1C11.77 2.1 13.2 3.53 13.2 5.3V7.2" stroke="#C9956B" stroke-width="1.25" stroke-linecap="round" />
+          </svg>
+          <span class="nav-badge" id="bagCountBadge" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <div class="mobile-drawer__backdrop" data-close-drawer></div>
+    <nav class="mobile-drawer__panel" aria-label="Mobile navigation">
+      <div class="mobile-drawer__head">
+        <span class="label-tracked">Atelier Menu</span>
+        <button class="icon-btn" type="button" id="mobileMenuClose" aria-label="Close navigation menu">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <line x1="2" y1="2" x2="16" y2="16" stroke="currentColor" stroke-width="1.3" />
+            <line x1="16" y1="2" x2="2" y2="16" stroke="currentColor" stroke-width="1.3" />
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-drawer__list">
+        <li><a href="#categories" class="mobile-drawer__link">Collections</a></li>
+        <li><a href="#bestsellers" class="mobile-drawer__link">Signature Pieces</a></li>
+        <li><a href="#four-cs" class="mobile-drawer__link">The Four Cs</a></li>
+        <li><a href="#bridal" class="mobile-drawer__link">Bridal Atelier</a></li>
+        <li><a href="#newsletter" class="mobile-drawer__link">Private Letters</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- 3. HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-blobs" aria-hidden="true">
+        <div class="hero-blob-wrap hero-blob-wrap--one" data-parallax="-0.14">
+          <div class="hero-blob hero-blob--one"></div>
+        </div>
+        <div class="hero-blob-wrap hero-blob-wrap--two" data-parallax="0.11">
+          <div class="hero-blob hero-blob--two"></div>
+        </div>
+        <div class="hero-blob-wrap hero-blob-wrap--three" data-parallax="-0.08">
+          <div class="hero-blob hero-blob--three"></div>
+        </div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="label-tracked hero-stagger" style="--stagger-index: 0">
+            Paris · Place Vendôme Atelier
+          </p>
+
+          <h1 class="hero-title hero-stagger" id="hero-heading" style="--stagger-index: 1">
+            Heirlooms of
+            <span class="hero-title__break">
+              <em class="hero-shimmer">Luminous</em> Poise
+            </span>
+          </h1>
+
+          <p class="hero-subtext hero-stagger" style="--stagger-index: 2">
+            Hand-forged in 18k rose gold and rare lavender amethyst. Sculpted in small
+            numbered editions for quiet, enduring radiance.
+          </p>
+
+          <div class="hero-actions hero-stagger" style="--stagger-index: 3">
+            <a href="#bestsellers" class="btn btn--primary">
+              <span>Explore Collection</span>
+            </a>
+            <a href="#bridal" class="btn btn--outline">
+              <span>Private Viewing</span>
+            </a>
+          </div>
+
+          <dl class="hero-meta hero-stagger" style="--stagger-index: 4">
+            <div class="hero-meta__item">
+              <dt class="label-tracked">Goldsmithing</dt>
+              <dd>Recycled 18k Rose Gold</dd>
+            </div>
+            <div class="hero-meta__divider" aria-hidden="true"></div>
+            <div class="hero-meta__item">
+              <dt class="label-tracked">Provenance</dt>
+              <dd>Hand-selected Amethyst</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hero-arch-wrap" data-parallax="0.08">
+            <svg class="hero-dotted-ring" viewBox="0 0 440 440" fill="none" aria-hidden="true">
+              <circle
+                cx="220"
+                cy="220"
+                r="204"
+                stroke="#C9956B"
+                stroke-width="1.2"
+                stroke-dasharray="2 11"
+                stroke-linecap="round"
+                opacity="0.72"
+              />
+              <circle
+                cx="220"
+                cy="220"
+                r="186"
+                stroke="#6B4BA1"
+                stroke-width="0.75"
+                stroke-dasharray="1 18"
+                stroke-linecap="round"
+                opacity="0.35"
+              />
+            </svg>
+
+            <div class="hero-arch">
+              <div class="hero-arch__glow" aria-hidden="true"></div>
+              <div class="hero-arch__inner-line" aria-hidden="true"></div>
+
+              <svg class="sparkle sparkle--1" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 1L14.3 9.7L23 12L14.3 14.3L12 23L9.7 14.3L1 12L9.7 9.7Z" fill="#C9956B" />
+              </svg>
+              <svg class="sparkle sparkle--2" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 1L14.3 9.7L23 12L14.3 14.3L12 23L9.7 14.3L1 12L9.7 9.7Z" fill="#C9956B" />
+              </svg>
+              <svg class="sparkle sparkle--3" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 1L14.3 9.7L23 12L14.3 14.3L12 23L9.7 14.3L1 12L9.7 9.7Z" fill="#C9956B" />
+              </svg>
+              <svg class="sparkle sparkle--4" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 1L14.3 9.7L23 12L14.3 14.3L12 23L9.7 14.3L1 12L9.7 9.7Z" fill="#C9956B" />
+              </svg>
+
+              <div class="hero-pendant-float" data-parallax="-0.09">
+                <svg
+                  class="hero-pendant-svg"
+                  id="heroSketchView"
+                  viewBox="0 0 320 420"
+                  fill="none"
+                  role="img"
+                  aria-label="Lumière 18k rose gold pear-cut amethyst pendant atelier sketch"
+                >
+                  <circle cx="160" cy="245" r="105" fill="url(#soft-glow)" />
+                  <path
+                    d="M92 0 C112 72, 134 116, 160 132 C186 116, 208 72, 228 0"
+                    stroke="url(#rg-metal)"
+                    stroke-width="2.1"
+                    stroke-dasharray="3 2.2"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M92 0 C112 72, 134 116, 160 132 C186 116, 208 72, 228 0"
+                    stroke="#EED2B8"
+                    stroke-width="0.7"
+                    opacity="0.7"
+                  />
+                  <ellipse cx="160" cy="134" rx="8" ry="11" stroke="url(#rg-metal)" stroke-width="2.6" />
+                  <path
+                    d="M153 145 L160 138 L167 145 L164 166 L156 166 Z"
+                    fill="url(#rg-metal-v)"
+                    stroke="#8B5A38"
+                    stroke-width="0.7"
+                  />
+                  <polygon points="160,144 163,149 160,154 157,149" fill="url(#gem-diamond)" stroke="#F7F3FB" stroke-width="0.5" />
+                  <polygon points="160,156 162.5,160 160,164 157.5,160" fill="url(#gem-diamond)" stroke="#F7F3FB" stroke-width="0.5" />
+                  <path
+                    d="M160 168 C179 196, 219 235, 219 278 C219 313, 193 338, 160 338 C127 338, 101 313, 101 278 C101 235, 141 196, 160 168 Z"
+                    stroke="url(#rg-metal)"
+                    stroke-width="4.2"
+                    fill="#F7F3FB"
+                    fill-opacity="0.14"
+                  />
+                  <path
+                    d="M160 183 C174 206, 204 239, 204 275 C204 301, 185 321, 160 321 C135 321, 116 301, 116 275 C116 239, 146 206, 160 183 Z"
+                    fill="url(#gem-amethyst)"
+                    stroke="url(#rg-metal)"
+                    stroke-width="1.6"
+                  />
+                  <polygon points="160,188 181,238 160,250 139,238" fill="#F7F3FB" fill-opacity="0.24" stroke="#F7F3FB" stroke-opacity="0.45" stroke-width="0.65" />
+                  <polygon points="181,238 201,273 177,282 160,250" fill="#D9CCF0" fill-opacity="0.22" stroke="#F7F3FB" stroke-opacity="0.4" stroke-width="0.65" />
+                  <polygon points="139,238 160,250 143,282 119,273" fill="#2A1745" fill-opacity="0.24" stroke="#F7F3FB" stroke-opacity="0.4" stroke-width="0.65" />
+                  <polygon points="160,250 177,282 160,316 143,282" fill="#F7F3FB" fill-opacity="0.16" stroke="#F7F3FB" stroke-opacity="0.55" stroke-width="0.7" />
+                  <polygon points="160,214 176,252 171,284 160,295 149,284 144,252" fill="#F7F3FB" fill-opacity="0.18" stroke="#F7F3FB" stroke-opacity="0.65" stroke-width="0.8" />
+                  <circle cx="160" cy="182" r="3" fill="url(#rg-metal)" />
+                  <circle cx="201" cy="257" r="3" fill="url(#rg-metal)" />
+                  <circle cx="119" cy="257" r="3" fill="url(#rg-metal)" />
+                  <circle cx="187" cy="308" r="2.8" fill="url(#rg-metal)" />
+                  <circle cx="133" cy="308" r="2.8" fill="url(#rg-metal)" />
+                  <line x1="160" y1="338" x2="160" y2="353" stroke="url(#rg-metal)" stroke-width="1.5" />
+                  <circle cx="160" cy="364" r="9.5" fill="url(#gem-pearl)" stroke="url(#rg-metal)" stroke-width="1.2" />
+                </svg>
+
+                <img
+                  src="images/pendant-lumiere.jpg"
+                  alt="Lumière 18k rose gold pear-cut amethyst pendant studio photograph"
+                  class="hero-pendant-photo"
+                  id="heroPhotoView"
+                />
+              </div>
+            </div>
+
+            <div class="hero-arch-caption">
+              <span class="label-tracked">Edition No. 04</span>
+              <span class="hero-arch-caption__name">Lumière Pear Pendant</span>
+              <div class="hero-stage-switch" role="group" aria-label="Hero presentation mode">
+                <button type="button" class="stage-chip is-active" data-hero-mode="sketch">Atelier Sketch</button>
+                <button type="button" class="stage-chip" data-hero-mode="photo">Studio Photo</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MARQUEE STRIP -->
+    <div class="marquee-strip" role="region" aria-label="Maison signatures">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">Handcrafted in Paris</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span class="marquee-item">18k Recycled Rose Gold</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span class="marquee-item">Natural Lavender Amethyst</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span class="marquee-item">Numbered Atelier Editions</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span class="marquee-item">Private Bridal Commissions</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item">Handcrafted in Paris</span>
+          <span class="marquee-star">✦</span>
+          <span class="marquee-item">18k Recycled Rose Gold</span>
+          <span class="marquee-star">✦</span>
+          <span class="marquee-item">Natural Lavender Amethyst</span>
+          <span class="marquee-star">✦</span>
+          <span class="marquee-item">Numbered Atelier Editions</span>
+          <span class="marquee-star">✦</span>
+          <span class="marquee-item">Private Bridal Commissions</span>
+          <span class="marquee-star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. SHOP BY CATEGORY (Interactive Category Filtering) -->
+    <section class="section categories" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <p class="label-tracked">Curated Forms</p>
+            <h2 class="section-title" id="categories-heading">
+              Shop by <em>Category</em>
+            </h2>
+          </div>
+          <p class="section-intro">
+            Select a silhouette below to view exclusively creations from that discipline.
+          </p>
+        </div>
+
+        <div class="category-grid">
+          <button
+            type="button"
+            class="category-card reveal"
+            data-category-trigger="rings"
+            style="--reveal-delay: 0s"
+          >
+            <div class="category-arch">
+              <img
+                class="category-photo"
+                src="images/ring-serenite.jpg"
+                alt="18k rose gold oval lavender amethyst solitaire ring"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-meta">
+              <span class="category-name">Rings</span>
+              <span class="underline-link">
+                <span>Explore Rings</span>
+                <span class="underline-link__arrow" aria-hidden="true">→</span>
+              </span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="category-card reveal"
+            data-category-trigger="pendants"
+            style="--reveal-delay: 0.08s"
+          >
+            <div class="category-arch">
+              <img
+                class="category-photo"
+                src="images/pendant-lumiere.jpg"
+                alt="18k rose gold pear-cut amethyst pendant necklace with pearl drop"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-meta">
+              <span class="category-name">Pendants</span>
+              <span class="underline-link">
+                <span>Explore Pendants</span>
+                <span class="underline-link__arrow" aria-hidden="true">→</span>
+              </span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="category-card reveal"
+            data-category-trigger="earrings"
+            style="--reveal-delay: 0.16s"
+          >
+            <div class="category-arch">
+              <img
+                class="category-photo"
+                src="images/earrings-etoile.jpg"
+                alt="18k rose gold huggie earrings with lilac sapphire drop charms"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-meta">
+              <span class="category-name">Earrings</span>
+              <span class="underline-link">
+                <span>Explore Earrings</span>
+                <span class="underline-link__arrow" aria-hidden="true">→</span>
+              </span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="category-card reveal"
+            data-category-trigger="bangles"
+            style="--reveal-delay: 0.24s"
+          >
+            <div class="category-arch">
+              <img
+                class="category-photo"
+                src="images/bangle-aurore.jpg"
+                alt="18k rose gold bypass cuff bangle with pearl and amethyst"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-meta">
+              <span class="category-name">Bangles</span>
+              <span class="underline-link">
+                <span>Explore Bangles</span>
+                <span class="underline-link__arrow" aria-hidden="true">→</span>
+              </span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BESTSELLERS / FILTERABLE COLLECTION GRID -->
+    <section class="section bestsellers" id="bestsellers" aria-labelledby="bestsellers-heading">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <p class="label-tracked" id="collectionSubtitle">The Atelier Edit</p>
+            <h2 class="section-title" id="bestsellers-heading">
+              Signature <em>Creations</em>
+            </h2>
+          </div>
+          <p class="section-intro">
+            Click any piece to inspect full specifications, save to your Likes, add to your Bag,
+            or acquire directly.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter creations by category">
+          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">
+            All <span class="filter-pill__count">(10)</span>
+          </button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="rings">
+            Rings <span class="filter-pill__count">(3)</span>
+          </button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="pendants">
+            Pendants <span class="filter-pill__count">(3)</span>
+          </button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="earrings">
+            Earrings <span class="filter-pill__count">(2)</span>
+          </button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="bangles">
+            Bangles <span class="filter-pill__count">(2)</span>
+          </button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="liked">
+            Liked <span class="filter-pill__count" id="likedTabCount">(0)</span>
+          </button>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite">
+          <!-- Rendered dynamically by script.js from the curated catalog -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. THE FOUR CS (Gemmological Discipline — Real Macro Photo + Plain-English Guide) -->
+    <section class="section four-cs" id="four-cs" aria-labelledby="four-cs-heading">
+      <div class="container four-cs-grid">
+        <div class="four-cs-visual reveal">
+          <div class="diamond-orbit">
+            <svg class="diamond-rings" viewBox="0 0 380 380" fill="none" aria-hidden="true">
+              <circle cx="190" cy="190" r="176" stroke="#C9956B" stroke-width="0.9" stroke-dasharray="2 10" opacity="0.58" />
+              <circle cx="190" cy="190" r="154" stroke="#D9CCF0" stroke-width="0.6" opacity="0.28" />
+            </svg>
+
+            <div class="diamond-photo-frame" id="diamondPhotoFrame" data-c-focus="cut">
+              <img
+                src="images/gemmology-diamond.jpg"
+                alt="Original macro photograph of a round brilliant-cut diamond showing crisp light-reflecting facets"
+                class="diamond-photo"
+                loading="lazy"
+              />
+              <div class="diamond-photo-vignette" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="four-cs-spotlight" id="fourCsSpotlight" aria-live="polite">
+            <span class="label-tracked label-tracked--light" id="spotlightLabel">01 · Cut Highlight</span>
+            <p class="four-cs-spotlight__text" id="spotlightText">
+              Notice the symmetrical star and triangular facets—each angle is polished to bounce light straight back to your eye.
+            </p>
+          </div>
+          <p class="four-cs-caption label-tracked">Original Brilliant-Cut Diamond · GIA Certified Standard</p>
+        </div>
+
+        <div class="four-cs-content reveal" style="--reveal-delay: 0.12s">
+          <p class="label-tracked label-tracked--light">Gemmological Guide</p>
+          <h2 class="section-title section-title--light" id="four-cs-heading">
+            The Four <em>Cs</em>, Explained Simply
+          </h2>
+          <p class="four-cs-lead">
+            Every diamond and amethyst we set is graded on four clear qualities—so you know
+            why a stone sparkles, how pure its colour looks, and how it feels to wear. Select any
+            quality below to inspect what it means.
+          </p>
+
+          <div class="four-cs-list" role="tablist" aria-label="The Four Cs interactive guide">
+            <button
+              type="button"
+              class="four-cs-item is-active"
+              role="tab"
+              aria-selected="true"
+              data-c-key="cut"
+            >
+              <span class="four-cs-num">01</span>
+              <div class="four-cs-item__body">
+                <div class="four-cs-item__head">
+                  <h3 class="four-cs-term">Cut — <em>How It Sparkles</em></h3>
+                  <span class="four-cs-badge">58 Facets</span>
+                </div>
+                <p class="four-cs-desc">
+                  Cut is how well a stone's flat surfaces are angled and polished. A precise cut
+                  bounces light back out the top for a bright, even glow instead of looking dull.
+                </p>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="four-cs-item"
+              role="tab"
+              aria-selected="false"
+              data-c-key="colour"
+            >
+              <span class="four-cs-num">02</span>
+              <div class="four-cs-item__body">
+                <div class="four-cs-item__head">
+                  <h3 class="four-cs-term">Colour — <em>Pure &amp; Tint-Free</em></h3>
+                  <span class="four-cs-badge">D–F Colourless</span>
+                </div>
+                <p class="four-cs-desc">
+                  White diamonds are graded from D (purest colourless) to Z. We use only top D–F
+                  stones with zero yellow tint so our 18k rose gold and purple amethysts stay crisp.
+                </p>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="four-cs-item"
+              role="tab"
+              aria-selected="false"
+              data-c-key="clarity"
+            >
+              <span class="four-cs-num">03</span>
+              <div class="four-cs-item__body">
+                <div class="four-cs-item__head">
+                  <h3 class="four-cs-term">Clarity — <em>Clean Inside</em></h3>
+                  <span class="four-cs-badge">VVS1 – IF</span>
+                </div>
+                <p class="four-cs-desc">
+                  Clarity checks for tiny natural marks inside a crystal. Our stones are nearly
+                  flawless even under 10× magnification, giving clear, glassy depth.
+                </p>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="four-cs-item"
+              role="tab"
+              aria-selected="false"
+              data-c-key="carat"
+            >
+              <span class="four-cs-num">04</span>
+              <div class="four-cs-item__body">
+                <div class="four-cs-item__head">
+                  <h3 class="four-cs-term">Carat — <em>Weight &amp; Size</em></h3>
+                  <span class="four-cs-badge">1 ct = 0.2 g</span>
+                </div>
+                <p class="four-cs-desc">
+                  Carat measures gemstone weight, not quality. We match stone weight to each ring
+                  or pendant silhouette so every piece feels balanced and comfortable all day.
+                </p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. BRIDAL BANNER -->
+    <section class="section bridal" id="bridal" aria-labelledby="bridal-heading">
+      <div class="container">
+        <div class="bridal-panel reveal">
+          <div class="bridal-panel__inner-border" aria-hidden="true"></div>
+          <div class="bridal-panel__glow" aria-hidden="true"></div>
+
+          <p class="label-tracked">Haute Bridal &amp; Promise</p>
+          <h2 class="bridal-title" id="bridal-heading">
+            Bespoke Rings, Conceived in <em>Silence</em>
+          </h2>
+          <p class="bridal-copy">
+            Sit privately with our Paris master setter over loose stones, hand-drawn gouache
+            sketches, and bespoke 18k rose-gold alloys crafted exclusively for your story.
+          </p>
+          <button type="button" class="btn btn--primary" id="reserveVisitBtn">
+            <span>Reserve your visit</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. NEWSLETTER -->
+    <section class="section newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container newsletter-inner reveal">
+        <p class="label-tracked">La Lettre Violette</p>
+        <h2 class="section-title" id="newsletter-heading">
+          Private Salon <em>Dispatches</em>
+        </h2>
+        <p class="newsletter-copy">
+          Receive quiet invitations to seasonal capsule unveilings and numbered high-jewellery editions.
+        </p>
+
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <label class="sr-only" for="newsletterEmail">Email address</label>
+          <input
+            class="newsletter-input"
+            id="newsletterEmail"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="Your email address"
+            required
+          />
+          <button class="btn btn--primary newsletter-submit" type="submit">
+            <span>Subscribe</span>
+          </button>
+        </form>
+
+        <p class="newsletter-status" id="newsletterStatus" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo brand-logo--light" aria-label="Violette back to top">
+            <svg class="brand-logo__gem" width="15" height="17" viewBox="0 0 16 18" fill="none" aria-hidden="true">
+              <polygon points="8,1 14.5,6.5 8,17 1.5,6.5" fill="url(#gem-lilac)" stroke="#C9956B" stroke-width="1.1" />
+              <line x1="1.5" y1="6.5" x2="14.5" y2="6.5" stroke="#C9956B" stroke-width="0.7" />
+            </svg>
+            <span class="brand-logo__word">Violette</span>
+          </a>
+          <p class="footer-tagline">
+            Quiet Parisian haute joaillerie in 18k rose gold, royal amethyst, and ethically traceable stones.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading label-tracked">Collections</h3>
+          <ul class="footer-links">
+            <li><a href="#bestsellers" data-footer-filter="rings">Solitaire Rings</a></li>
+            <li><a href="#bestsellers" data-footer-filter="pendants">Heirloom Pendants</a></li>
+            <li><a href="#bestsellers" data-footer-filter="earrings">Articulated Earrings</a></li>
+            <li><a href="#bestsellers" data-footer-filter="bangles">Sculpted Bangles</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading label-tracked">The Maison</h3>
+          <ul class="footer-links">
+            <li><a href="#four-cs">The Four Cs</a></li>
+            <li><a href="#bridal">Bridal Commissions</a></li>
+            <li><a href="#bestsellers">Signature Edit</a></li>
+            <li><a href="#newsletter">Salon Letters</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading label-tracked">Paris Atelier</h3>
+          <ul class="footer-links footer-links--static">
+            <li>14 Rue de la Paix, 75002 Paris</li>
+            <li>Tuesday – Saturday, 10:30 – 19:00</li>
+            <li>concierge@violette-atelier.paris</li>
+            <li>Private appointments on request</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Maison Violette Paris. All rights reserved.</p>
+        <p class="footer-copy footer-credit">Developed by <span>Bhargavi N</span></p>
+        <p class="footer-copy">Crafted in 18k Rose Gold &amp; Certified Gemstones</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRODUCT DETAIL MODAL (Opened on product card click) -->
+  <dialog class="product-modal" id="productModal" aria-labelledby="modalProductTitle">
+    <div class="product-modal__shell">
+      <button
+        class="icon-btn product-modal__close"
+        type="button"
+        data-close-dialog="productModal"
+        aria-label="Close product details"
+      >
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <line x1="2" y1="2" x2="16" y2="16" stroke="currentColor" stroke-width="1.3" />
+          <line x1="16" y1="2" x2="2" y2="16" stroke="currentColor" stroke-width="1.3" />
+        </svg>
+      </button>
+
+      <div class="product-modal__grid">
+        <!-- Left Gallery -->
+        <div class="product-modal__gallery">
+          <div class="product-modal__frame" id="modalImageFrame" data-undertone="lilac">
+            <span class="product-badge" id="modalBadge">New</span>
+            <img id="modalImage" class="product-modal__img" src="" alt="" />
+            <div class="undertone-glaze" aria-hidden="true"></div>
+          </div>
+          <div class="product-modal__views" role="group" aria-label="Image view mode">
+            <button type="button" class="view-chip is-active" data-modal-view="studio">Studio View</button>
+            <button type="button" class="view-chip" data-modal-view="macro">Macro Detail</button>
+          </div>
+
+          <!-- Skin Undertone Preview Selector -->
+          <div class="undertone-bar" role="group" aria-label="Preview lighting and undertone">
+            <span class="undertone-bar__label">Tone Light</span>
+            <div class="undertone-swatches">
+              <button type="button" class="undertone-swatch is-active" data-undertone="lilac" aria-label="Lilac studio light" title="Lilac Studio"></button>
+              <button type="button" class="undertone-swatch" data-undertone="porcelain" aria-label="Cool porcelain tone" title="Cool Porcelain"></button>
+              <button type="button" class="undertone-swatch" data-undertone="honey" aria-label="Warm honey tone" title="Warm Honey"></button>
+              <button type="button" class="undertone-swatch" data-undertone="espresso" aria-label="Deep espresso tone" title="Deep Espresso"></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Details & Actions -->
+        <div class="product-modal__body">
+          <p class="label-tracked" id="modalCategoryLabel">Rings · Edition No. 01</p>
+          <h2 class="product-modal__title" id="modalProductTitle">Product Name</h2>
+          <div class="product-modal__price-row">
+            <p class="product-modal__price" id="modalPrice">€2,450</p>
+            <span class="product-modal__shipping">Complimentary Insured Courier</span>
+          </div>
+
+          <p class="product-modal__desc" id="modalDescription"></p>
+
+          <!-- Detailed Specifications (Cost, Colour, Metal, Stone, Cut, Carat, Clarity, Origin) -->
+          <dl class="spec-grid" id="modalSpecGrid"></dl>
+
+          <!-- Edition Provenance Passport -->
+          <details class="atelier-passport" id="modalPassport">
+            <summary class="atelier-passport__summary">
+              <span>Atelier Provenance Passport</span>
+              <span class="atelier-passport__icon" aria-hidden="true">+</span>
+            </summary>
+            <dl class="passport-grid" id="modalPassportGrid"></dl>
+          </details>
+
+          <!-- Variant / Size Selector -->
+          <div class="variant-block">
+            <span class="label-tracked" id="modalVariantLabel">Select Size</span>
+            <div class="variant-options" id="modalVariantOptions" role="radiogroup" aria-labelledby="modalVariantLabel"></div>
+          </div>
+
+          <!-- Primary Commerce Actions: Add to Cart, Buy Now, Add to Likes -->
+          <div class="modal-actions">
+            <button type="button" class="btn btn--primary" id="modalAddToCartBtn">
+              <span>Add to Cart</span>
+            </button>
+            <button type="button" class="btn btn--rose" id="modalBuyNowBtn">
+              <span>Buy Now</span>
+            </button>
+            <button type="button" class="btn btn--outline btn--like" id="modalLikeBtn" aria-pressed="false">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path
+                  d="M10 17.2C10 17.2 3 12.6 3 7.6C3 5.2 4.9 3.4 7.1 3.4C8.4 3.4 9.5 4.1 10 5.1C10.5 4.1 11.6 3.4 12.9 3.4C15.1 3.4 17 5.2 17 7.6C17 12.6 10 17.2 10 17.2Z"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span id="modalLikeText">Add to Likes</span>
+            </button>
+          </div>
+
+          <p class="modal-feedback" id="modalFeedback" role="status" aria-live="polite"></p>
+
+          <!-- Pair in the Atelier -->
+          <div class="pairing-block">
+            <span class="label-tracked">Pair in the Atelier</span>
+            <div class="pairing-grid" id="modalPairingGrid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- BESPOKE BRIDAL SALON & STONE STUDIO MODAL -->
+  <dialog class="product-modal bridal-modal" id="bridalModal" aria-labelledby="bridalModalTitle">
+    <div class="product-modal__shell">
+      <button
+        class="icon-btn product-modal__close"
+        type="button"
+        data-close-dialog="bridalModal"
+        aria-label="Close bespoke studio"
+      >
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <line x1="2" y1="2" x2="16" y2="16" stroke="currentColor" stroke-width="1.3" />
+          <line x1="16" y1="2" x2="2" y2="16" stroke="currentColor" stroke-width="1.3" />
+        </svg>
+      </button>
+
+      <div class="product-modal__grid">
+        <div class="bridal-preview-stage">
+          <span class="label-tracked">Live Gouache Preview</span>
+          <div class="bridal-ring-canvas" id="bridalRingCanvas">
+            <!-- Dynamically rendered bespoke SVG ring preview -->
+          </div>
+          <p class="bridal-preview-caption" id="bridalPreviewSummary">
+            Oval Lavender Amethyst · Cathedral 18k Rose Gold
+          </p>
+        </div>
+
+        <form class="product-modal__body" id="bridalBookingForm">
+          <p class="label-tracked">Paris Salon · Place Vendôme</p>
+          <h2 class="product-modal__title" id="bridalModalTitle">Bespoke Stone <em>Studio</em></h2>
+          <p class="product-modal__desc">
+            Compose your preferred silhouette and gemstone hue below, then reserve a private viewing
+            with our master setter.
+          </p>
+
+          <div class="variant-block">
+            <span class="label-tracked">1. Stone Cut</span>
+            <div class="variant-options" data-bridal-group="cut">
+              <button type="button" class="variant-chip is-active" data-bridal-opt="cut" data-val="oval">Oval</button>
+              <button type="button" class="variant-chip" data-bridal-opt="cut" data-val="pear">Pear</button>
+              <button type="button" class="variant-chip" data-bridal-opt="cut" data-val="emerald">Emerald</button>
+              <button type="button" class="variant-chip" data-bridal-opt="cut" data-val="cushion">Cushion</button>
+            </div>
+          </div>
+
+          <div class="variant-block">
+            <span class="label-tracked">2. Gemstone Hue</span>
+            <div class="variant-options" data-bridal-group="hue">
+              <button type="button" class="variant-chip is-active" data-bridal-opt="hue" data-val="lavender">Lavender Amethyst</button>
+              <button type="button" class="variant-chip" data-bridal-opt="hue" data-val="royal">Royal Violet</button>
+              <button type="button" class="variant-chip" data-bridal-opt="hue" data-val="aubergine">Aubergine Spinel</button>
+              <button type="button" class="variant-chip" data-bridal-opt="hue" data-val="diamond">D–F Diamond</button>
+            </div>
+          </div>
+
+          <div class="variant-block">
+            <span class="label-tracked">3. 18k Rose-Gold Setting</span>
+            <div class="variant-options" data-bridal-group="setting">
+              <button type="button" class="variant-chip is-active" data-bridal-opt="setting" data-val="cathedral">Cathedral Solitaire</button>
+              <button type="button" class="variant-chip" data-bridal-opt="setting" data-val="halo">Pavé Diamond Halo</button>
+            </div>
+          </div>
+
+          <div class="bridal-form-row">
+            <div class="checkout-field">
+              <label class="label-tracked" for="bridalGuestName">Your Name</label>
+              <input class="checkout-input" id="bridalGuestName" type="text" required placeholder="Camille Laurent" />
+            </div>
+            <div class="checkout-field">
+              <label class="label-tracked" for="bridalDate">Preferred Day</label>
+              <input class="checkout-input" id="bridalDate" type="date" required />
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--primary">
+            <span>Confirm Private Salon Request</span>
+          </button>
+
+          <div class="bridal-confirm-note" id="bridalConfirmNote" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SEARCH DIALOG -->
+  <dialog class="atelier-dialog" id="searchDialog" aria-labelledby="searchDialogTitle">
+    <div class="atelier-dialog__inner">
+      <div class="atelier-dialog__head">
+        <span class="label-tracked" id="searchDialogTitle">Search Creations</span>
+        <button class="icon-btn" type="button" data-close-dialog="searchDialog" aria-label="Close search">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <line x1="2" y1="2" x2="16" y2="16" stroke="currentColor" stroke-width="1.3" />
+            <line x1="16" y1="2" x2="2" y2="16" stroke="currentColor" stroke-width="1.3" />
+          </svg>
+        </button>
+      </div>
+      <label class="sr-only" for="atelierSearchInput">Search by name, category, or gemstone</label>
+      <input
+        class="atelier-search-input"
+        id="atelierSearchInput"
+        type="search"
+        placeholder="Search amethyst, solitaire, bangle, lilac…"
+      />
+      <ul class="atelier-search-results" id="searchResultsList"></ul>
+    </div>
+  </dialog>
+
+  <!-- LIKES DIALOG -->
+  <dialog class="atelier-dialog atelier-dialog--wide" id="likesDialog" aria-labelledby="likesDialogTitle">
+    <div class="atelier-dialog__inner">
+      <div class="atelier-dialog__head">
+        <span class="label-tracked" id="likesDialogTitle">Saved Likes</span>
+        <button class="icon-btn" type="button" data-close-dialog="likesDialog" aria-label="Close saved likes">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <line x1="2" y1="2" x2="16" y2="16" stroke="currentColor" stroke-width="1.3" />
+            <line x1="16" y1="2" x2="2" y2="16" stroke="currentColor" stroke-width="1.3" />
+          </svg>
+        </button>
+      </div>
+      <div id="likesDialogBody" class="drawer-list"></div>
+    </div>
+  </dialog>
+
+  <!-- SHOPPING BAG & BUY CHECKOUT DIALOG -->
+  <dialog class="atelier-dialog atelier-dialog--wide" id="bagDialog" aria-labelledby="bagDialogTitle">
+    <div class="atelier-dialog__inner">
+      <div class="atelier-dialog__head">
+        <span class="label-tracked" id="bagDialogTitle">Atelier Shopping Bag</span>
+        <button class="icon-btn" type="button" data-close-dialog="bagDialog" aria-label="Close shopping bag">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <line x1="2" y1="2" x2="16" y2="16" stroke="currentColor" stroke-width="1.3" />
+            <line x1="16" y1="2" x2="2" y2="16" stroke="currentColor" stroke-width="1.3" />
+          </svg>
+        </button>
+      </div>
+      <div id="bagDialogBody"></div>
+    </div>
+  </dialog>
+
+  <!-- Custom Cursor & Sparkle Trail Layer (desktop fine pointer only) -->
+  <div class="cursor-layer" id="cursorLayer" popover="manual" aria-hidden="true">
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+  </div>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
